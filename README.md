@@ -42,6 +42,7 @@
   <img src="https://img.shields.io/badge/-Docker-111?style=flat-square&logo=docker&logoColor=2496ED" />
   <img src="https://img.shields.io/badge/-Postman-111?style=flat-square&logo=postman&logoColor=FF6C37" />
   <img src="https://img.shields.io/badge/-Cloudflare-111?style=flat-square&logo=cloudflare&logoColor=F38020" />
+  <img src="https://img.shields.io/badge/-AWS-111?style=flat-square&logo=amazonaws&logoColor=FF9900" />
   <img src="https://img.shields.io/badge/-Jest-111?style=flat-square&logo=jest&logoColor=E0384D" />
   <img src="https://img.shields.io/badge/-Ubuntu-111?style=flat-square&logo=ubuntu&logoColor=E95420" />
   <img src="https://img.shields.io/badge/-Nginx-111?style=flat-square&logo=nginx&logoColor=009639" />
